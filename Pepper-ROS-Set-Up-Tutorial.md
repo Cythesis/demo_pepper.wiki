@@ -52,3 +52,15 @@ void Motion::writeJoints(const std::vector <double> &joint_commands)
   }
 }
 ```
+
+## Step 4: Clone this repo and launch test code
+```
+cd ~/catkin_ws/src
+git clone https://github.com/Cythesis/demo_pepper.git
+cd ~/catkin_ws
+catkin_make
+```
+
+```
+roslaunch demo_pepper moveit_planner.launch robot_ip:=<your_robot_ip>
+```
