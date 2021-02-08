@@ -43,7 +43,7 @@ imu0_config: [false, false, false,
               true,  true,  false]
 imu0_differential: false
 ```
-The order of odom and imu config booleans are: 
+The order of odom and imu config booleans are:   
 X,Y,Z,  
 roll,pitch,yaw,  
 X˙,Y˙,Z˙,  
