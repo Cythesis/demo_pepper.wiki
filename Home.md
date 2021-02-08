@@ -1,1 +1,1 @@
-Welcome to the demo_pepper wiki!
+Please use the tabs on the side to navigate to tutorials of your choice.
