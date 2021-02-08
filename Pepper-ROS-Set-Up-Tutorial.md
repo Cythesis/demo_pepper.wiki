@@ -25,19 +25,19 @@ catkin_make
 ```
 ## Step 3: Issues
 ### Issue 1: Installing pepper meshes
-Issue: unable to click agree on installation.
+Issue: unable to click agree on installation.  
 Fix: Use tab key to navigate choices
 
 ### Issue 2: ROS_Driver error
-Issue: ROS_Driver is already registered.
+Issue: ROS_Driver is already registered.  
 Fix: Ensure no ROS node is running in Pepper machine
 
 ### Issue 3: Audio error
-Issue: Driver audio problem
+Issue: Driver audio problem  
 Fix: Inside /naoqi_driver/share/boot_config.json | set audio <enabled> parameter to false.
 
 ### Issue 4: Moveit error
-Issue: Moveit plan successfully but does not move
+Issue: Moveit plan successfully but does not move  
 Fix: Inside /naoqi_dcm_driver/src/motion.cpp, replace Motion::writeJoints with:
 ```
 void Motion::writeJoints(const std::vector <double> &joint_commands)
