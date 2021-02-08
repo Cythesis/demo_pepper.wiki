@@ -44,9 +44,9 @@ imu0_config: [false, false, false,
 imu0_differential: false
 ```
 The order of odom and imu config booleans are: 
-X,Y,Z,
-roll,pitch,yaw,
-X˙,Y˙,Z˙,
-roll˙,pitch˙,yaw˙,
-X¨,Y¨,Z¨. 
+X,Y,Z,  
+roll,pitch,yaw,  
+X˙,Y˙,Z˙,  
+roll˙,pitch˙,yaw˙,  
+X¨,Y¨,Z¨.   
 In this example, we are fusing X and Y velocity and the yaw velocity.
