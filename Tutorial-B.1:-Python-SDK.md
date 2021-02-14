@@ -4,6 +4,10 @@ The Python API for Aldebaran robots allows you to:
 - Create Python modules that can run remotely or on the robot.
 Using Python is one of the easiest ways to program with Pepper robots.
 
+## Installation
+The python SDK file can be installed [here](https://developer.softbankrobotics.com/pepper-naoqi-25-downloads-linux)
+The installation instruction for Linux/Mac/Windows can be found [here](https://developer.softbankrobotics.com/pepper-naoqi-25/naoqi-developer-guide/sdks/python-sdk/python-sdk-installation-guide)
+
 ## Key Concept
 The basic approach is:
 - Import qi
