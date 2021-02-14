@@ -20,6 +20,17 @@ tts.say("Hello, world")
 ```
 
 ## How to import qi/naoqi
+### Qi (Recommended)
+```
+import qi
+try:
+    app = qi.Application(url='tcp://<ROBOT_IP>:9559')
+except RuntimeError:
+    print ("Can't connect to Pepper")
+    sys.exit(1)
+app.start()
+session = app.session
+```
 ### NAOqi
 ```
 from naoqi import *
@@ -33,17 +44,7 @@ except Exception,e:
   exit(1)
 
 ```
-### Qi
-```
-import qi
-try:
-    app = qi.Application(url='tcp://<ROBOT_IP>:9559')
-except RuntimeError:
-    print ("Can't connect to Pepper")
-    sys.exit(1)
-app.start()
-session = app.session
-```
+
 
 ## Important Modules
 - ALMemory: A centralized memory used to store all key information related to the hardware configuration of your robot.
