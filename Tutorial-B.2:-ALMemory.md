@@ -44,10 +44,8 @@ except RuntimeError,e:
 ```
 
 ## Basic Usage: Getting Data
-from naoqi import ALProxy
-
-# create proxy on ALMemory
 ```
+from naoqi import ALProxy
 memProxy = ALProxy("ALMemory","localhost",9559)
 
 #get data. Val can be int, float, list, string
