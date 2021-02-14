@@ -47,11 +47,12 @@ except RuntimeError,e:
 from naoqi import ALProxy
 
 # create proxy on ALMemory
+```
 memProxy = ALProxy("ALMemory","localhost",9559)
 
 #get data. Val can be int, float, list, string
 val = memProxy.getData("myValueName1")
-
+```
 ## Basic Usage: Raising an event
 ```
 from naoqi import ALProxy
