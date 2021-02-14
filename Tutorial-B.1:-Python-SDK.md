@@ -44,3 +44,10 @@ except RuntimeError:
 app.start()
 session = app.session
 ```
+
+## Important Modules
+- ALMemory: A centralized memory used to store all key information related to the hardware configuration of your robot.
+- ALMotion: Provides methods which facilitate making the robot move.
+- ALTextToSpeech: Allows the robot to speak.
+- ALRobotPosture: ALRobotPosture module allows you to make the robot go to different predefined postures.
+- ALAutonomousLife: Module that makes the robot alive (or not) at all times.
