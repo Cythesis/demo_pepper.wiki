@@ -26,9 +26,6 @@ from naoqi import *
 try:
 
   pythonModule = myModule("pythonModule")
-  prox = ALProxy("ALMemory")
-  #prox.insertData("val",1) # forbidden, data is optimized and doesn't manage callback
-  prox.subscribeToEvent("FaceDetected","pythonModule", "pythondatachanged") #  event is case sensitive !
 
 except Exception,e:
   print "error"
