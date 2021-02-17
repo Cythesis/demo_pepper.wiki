@@ -33,6 +33,7 @@ Fix: Use tab key to navigate choices
 Issue: ROS_Driver is already registered.  
 Fix: Ensure no ROS node is running in Pepper machine
 ```
+ssh -X nao@<ROBOT_IP>
 rosnode kill -a
 ```
 
