@@ -23,5 +23,6 @@ To run NaoQi Framework without downloading on PC. Copy and paste desired python 
 ```
 python <file_name>.py
 ```
+If files are not running make sure to edit files to have the correct robot IP.
 ### Step 3e: 
 To run NaoQi Framework on your PC. Follow **tutorial B.1**.
