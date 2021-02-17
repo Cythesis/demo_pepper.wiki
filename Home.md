@@ -1,6 +1,6 @@
 Please use the tabs on the side to navigate to tutorials of your choice.
 
-There are 3 tutorial lines:
+There are 3 ways of controlling the Pepper robot:
 - A: ROS
 - B: Python SDK
 - C: Choregraphe
