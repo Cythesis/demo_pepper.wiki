@@ -26,3 +26,10 @@ python <file_name>.py
 If files are not running make sure to edit files to have the correct robot IP.
 ### Step 3e: 
 To run NaoQi Framework on your PC. Follow **tutorial B.1**.
+### Step 4:
+From /demo_pepper/scripts, copy B_cmdline.py to robot working directory.  
+Start the script by navigating to the directory through ssh and type: `python B_cmdline.py`
+### Step 5:
+In B_cmdline.py debug mode, type `tts.say('Hello World')` and press enter. The robot will say the written sentence.
+### Step 5a: 
+To know more about NaoQi API visit: http://doc.aldebaran.com/2-5/naoqi/index.html
