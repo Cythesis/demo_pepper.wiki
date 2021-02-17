@@ -32,6 +32,9 @@ Fix: Use tab key to navigate choices
 ### Issue 2: ROS_Driver error
 Issue: ROS_Driver is already registered.  
 Fix: Ensure no ROS node is running in Pepper machine
+```
+rosnode kill -a
+```
 
 ### Issue 3: Audio error
 Issue: Driver audio problem  
