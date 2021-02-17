@@ -15,7 +15,7 @@ After the robot finish starting up, press the power button again to obtain its *
 ### Step 3a: 
 To launch ROS (Pepper driver and MoveIt), follow **Tutorial A.1**.  
 ### Step 3b: 
-To access robot terminal: Open a new terminal, in the terminal, **ssh **into the robot `ssh -X nao@<ROBOT_IP>`  
+To access robot terminal: Open a new terminal, in the terminal, **ssh** into the robot `ssh -X nao@<ROBOT_IP>`  
 ### Step 3c: 
 To access and move files to and from Pepper robot, files can be access from ubuntu **file explorer network**.
 ### Step 3d: 
