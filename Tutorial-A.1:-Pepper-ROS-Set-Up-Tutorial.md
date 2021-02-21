@@ -1,5 +1,5 @@
 ## Description
-This wiki documents the full process of how to install Pepper ROS components and get it working.
+This wiki documents the full process of how to install Pepper ROS components and get it working. By the end of this tutorial, you should be able to see ROS publishing sensors topics and be able to control robot via MoveIt.
 
 ## System
 - Ubuntu 18.04
