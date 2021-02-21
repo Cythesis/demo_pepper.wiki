@@ -11,7 +11,7 @@ To get started with the real robot: B is recommended.
 ### Step 1: 
 To get started first turn on the robot by pressing the power button under its tablet.  
 ### Step 2: 
-After the robot finish starting up, press the power button again to obtain its **IP address**.  
+After the robot finish starting up, press the power button again to obtain its **IP address**. If the robot is not connected, follow **Tutorial D.1**
 ### Step 3a: 
 To launch ROS (Pepper driver and MoveIt), follow **Tutorial A.1**.  
 ### Step 3b: 
