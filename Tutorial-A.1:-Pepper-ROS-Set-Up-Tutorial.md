@@ -69,4 +69,5 @@ After connected, topics will be published.
 ```
 rostopic list
 ```
-In rviz, you can control the hand, and set goal to random to experiment if it works. 
+In rviz, you can control the hand, and set goal to random to experiment if it works.  
+If you exit the code, Pepper arm will go limp, make sure to support it.
