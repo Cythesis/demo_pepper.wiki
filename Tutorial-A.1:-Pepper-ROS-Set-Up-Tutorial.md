@@ -14,6 +14,7 @@ git clone https://github.com/ros-naoqi/pepper_dcm_robot.git
 git clone https://github.com/ros-naoqi/pepper_moveit_config.git
 git clone https://github.com/ros-naoqi/pepper_robot
 git clone https://github.com/ros-naoqi/pepper_virtual.git
+git clone https://github.com/ros-naoqi/naoqi_dcm_driver.git
 git clone https://github.com/Cythesis/demo_pepper.git
 ```
 ## Step 2: Install dependencies
