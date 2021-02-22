@@ -14,6 +14,7 @@ git clone https://github.com/ros-naoqi/pepper_dcm_robot.git
 git clone https://github.com/ros-naoqi/pepper_moveit_config.git
 git clone https://github.com/ros-naoqi/pepper_robot
 git clone https://github.com/ros-naoqi/pepper_virtual.git
+git clone https://github.com/Cythesis/demo_pepper.git
 ```
 ## Step 2: Install dependencies
 ```
@@ -58,14 +59,7 @@ void Motion::writeJoints(const std::vector <double> &joint_commands)
 }
 ```
 
-## Step 4: Clone this repo and launch test code
-```
-cd ~/catkin_ws/src
-git clone https://github.com/Cythesis/demo_pepper.git
-cd ~/catkin_ws
-catkin_make
-```
-
+## Step 4: Launch test code
 ```
 roslaunch demo_pepper moveit_planner.launch robot_ip:=<your_robot_ip>
 ```
