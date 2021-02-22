@@ -60,6 +60,11 @@ void Motion::writeJoints(const std::vector <double> &joint_commands)
 ```
 
 ## Step 4: Launch test code
+
 ```
 roslaunch demo_pepper moveit_planner.launch robot_ip:=<your_robot_ip>
+```
+After connected, topics will be published.
+```
+rostopic list
 ```
