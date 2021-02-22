@@ -69,3 +69,4 @@ After connected, topics will be published.
 ```
 rostopic list
 ```
+In rviz, you can control the hand, and set goal to random to experiment if it works. 
